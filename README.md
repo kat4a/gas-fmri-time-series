@@ -16,10 +16,15 @@ Coursework for **Advanced Time Series**, MSc in Statistical Sciences, University
 - At a 5σ spike the Gaussian filters move the level, while the Student-t score bounds the effect of a single observation.
 - Limitations: one subject and scan; mild positive skew and remaining autocorrelation suggest a skew-t conditional and a higher-order dynamic.
 
+![Filtered paths around the largest outlier in ROI 32](figures/outlier_zoom.png)
+
+*Largest outlier in ROI 32 (y ≈ 5.2): the Kalman and Gaussian GAS filters jump with it, the Student-t GAS filter moves much less.*
+
 | Script | What it does |
 |---|---|
 | `1_eda.R` | Extracts the two series; normality, stationarity (ADF, KPSS) and Ljung-Box tests; Student-t fit by maximum likelihood; plots |
 | `2_fit_models.R` | Fits the Kalman filter and the Gaussian and Student-t GAS models; comparison table (log-likelihood, AIC, BIC); likelihood-ratio test for heavy tails |
 | `3_diagnostics.R` | Filtered paths, behaviour at the largest outlier, Ljung-Box tests on residuals, PIT histograms |
 
-The data file (`fMRI-ROI-time-series.RData`) is not included. Run the scripts in order; outputs go to `results/`.
+## Data and how to run
+The data file (`fMRI-ROI-time-series.RData`) was provided by the course and is not included. The series come from the NKI-Rockland Sample, which is shared publicly through the International Neuroimaging Data-sharing Initiative (INDI). Put the file in the repository folder and run the scripts in order; outputs go to `results/`.
