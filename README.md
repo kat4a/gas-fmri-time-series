@@ -1,6 +1,6 @@
 # Score-driven models for fMRI BOLD signals (R)
 
-Coursework for **Advanced Time Series**, MSc in Statistical Sciences, University of Bologna, May 2026.
+Coursework for **Advanced Time Series**, MSc in Statistical Sciences, University of Bologna, May 2026. Full report: [gas_fmri_report.pdf](gas_fmri_report.pdf).
 
 **Question.** Does a heavy-tailed score-driven (GAS) model beat Gaussian models on non-Gaussian data, and what does it cost when the data are Gaussian?
 
