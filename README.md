@@ -19,7 +19,7 @@ Coursework for **Advanced Time Series**, MSc in Statistical Sciences, University
 | Script | What it does |
 |---|---|
 | `1_eda.R` | Extracts the two series; normality, stationarity (ADF, KPSS) and Ljung-Box tests; Student-t fit by maximum likelihood; plots |
-| `2_fit_models.R` | Fits the Kalman filter and the Gaussian and Student-t GAS models |
-| `3_diagnostics.R` | Model comparison, likelihood-ratio test, filtered paths, residual and PIT diagnostics |
+| `2_fit_models.R` | Fits the Kalman filter and the Gaussian and Student-t GAS models; comparison table (log-likelihood, AIC, BIC); likelihood-ratio test for heavy tails |
+| `3_diagnostics.R` | Filtered paths, behaviour at the largest outlier, Ljung-Box tests on residuals, PIT histograms |
 
 The data file (`fMRI-ROI-time-series.RData`) is not included. Run the scripts in order; outputs go to `results/`.
